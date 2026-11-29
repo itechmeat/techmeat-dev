@@ -4,7 +4,7 @@ description: "open-second-brain की कहानी: VPS पर Hermes, Obsid
 pubDate: 2026-05-09
 locale: hi
 tags: [second-brain, dark-factory, hermes, openclaw, claude-code, codex]
-ogImage: "/posters/og/posts/building-techmeat-dev-with-coding-agents.png"
+ogImage: "/posters/og/posts/how-i-built-open-second-brain.png"
 prFileId: d44d664de2635ee608bf5793e216bbc7c5689035c8fe0ac3713f747758e4ccf3
 ---
 

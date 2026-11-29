@@ -7,7 +7,7 @@ import { defaultLocale } from "../i18n/config";
 import { t } from "../i18n/t";
 import { RECENTLY_UPDATED_DAYS, RECENTLY_UPDATED_LIMIT } from "../lib/recentlyUpdated";
 import { isVisiblePost } from "../lib/postVisibility";
-import { AUTHOR, resolveSite } from "../lib/site";
+import { AUTHOR, AUTHOR_ID, SITE_NAME, WEBSITE_ID, blogId, resolveSite } from "../lib/site";
 
 const locale = defaultLocale;
 
@@ -23,21 +23,39 @@ const recentlyUpdated = sorted
   .sort((a, b) => (b.data.updatedDate?.getTime() ?? 0) - (a.data.updatedDate?.getTime() ?? 0))
   .slice(0, RECENTLY_UPDATED_LIMIT);
 
+const title = t("home.title", locale);
 const description = t("home.metaDescription", locale);
 const site = resolveSite(Astro.site);
+const pageUrl = new URL("/", site).toString();
 
-const websiteSchema = {
-  name: "techmeat.dev",
-  url: site.toString(),
-  description,
-  inLanguage: locale,
-  author: AUTHOR,
-  publisher: AUTHOR,
-};
+const homeGraph = [
+  AUTHOR,
+  {
+    "@type": "WebSite",
+    "@id": WEBSITE_ID,
+    name: SITE_NAME,
+    url: pageUrl,
+    description,
+    inLanguage: locale,
+    author: { "@id": AUTHOR_ID },
+    publisher: { "@id": AUTHOR_ID },
+  },
+  {
+    "@type": "Blog",
+    "@id": blogId(locale, site),
+    name: SITE_NAME,
+    url: pageUrl,
+    description,
+    inLanguage: locale,
+    author: { "@id": AUTHOR_ID },
+    publisher: { "@id": AUTHOR_ID },
+    isPartOf: { "@id": WEBSITE_ID },
+  },
+];
 ---
 
-<BaseLayout title="techmeat.dev" description={description} ogImage="/posters/og/pages/home.png">
-  <SchemaJsonLd type="WebSite" data={websiteSchema} />
+<BaseLayout title={title} description={description} ogImage="/posters/og/pages/home.png">
+  <SchemaJsonLd graph={homeGraph} />
   <section class="hero">
       <h1>techmeat.dev</h1>
       <p>{t("home.heroTagline", locale)}</p>
@@ -52,11 +70,12 @@ const websiteSchema = {
             return (
               <li>
                 <PostCard
-                  href={`/posts/${slug}`}
+                  href={`/posts/${slug}/`}
                   title={entry.data.title}
                   description={entry.data.description}
                   pubDate={entry.data.pubDate}
                   locale={locale}
+                  headingTag="h3"
                 />
               </li>
             );
@@ -74,7 +93,7 @@ const websiteSchema = {
               const slug = entry.id.split("/")[0];
               return (
                 <li>
-                  <a href={`/posts/${slug}`}>{entry.data.title}</a>
+                  <a href={`/posts/${slug}/`}>{entry.data.title}</a>
                 </li>
               );
             })}
@@ -86,7 +105,7 @@ const websiteSchema = {
   {
     totalPosts > 10 && (
       <p class="view-all">
-        <a href="/posts">{t("home.viewAllPosts", locale)}</a>
+        <a href="/posts/">{t("home.viewAllPosts", locale)}</a>
       </p>
     )
   }

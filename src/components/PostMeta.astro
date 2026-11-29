@@ -4,6 +4,7 @@ import { t } from "../i18n/t";
 import { tagLabel } from "../i18n/tags";
 import { formatDate } from "../lib/formatDate";
 import { readingTime } from "../lib/readingTime";
+import { AUTHOR } from "../lib/site";
 import type { Locale } from "../i18n/config";
 
 interface Props {
@@ -16,25 +17,28 @@ interface Props {
 
 const { pubDate, updatedDate, tags, body, locale } = Astro.props;
 const minutes = readingTime(body);
-const tagPrefix = locale === "en" ? "" : `/${locale}`;
+const localePrefix = locale === "en" ? "" : `/${locale}`;
+const aboutHref = `${localePrefix}/about/`;
 ---
 
 <div class="post-meta">
+  <a class="post-author" href={aboutHref} rel="author">{t("post.byAuthor", locale, { author: AUTHOR.name })}</a>
+  <span aria-hidden="true"> · </span>
   <time datetime={pubDate.toISOString()}>{formatDate(pubDate, locale)}</time>
   {
     updatedDate && (
       <>
-        <span> · </span>
+        <span aria-hidden="true"> · </span>
         <span>
           {t("post.updatedOn", locale)} <time datetime={updatedDate.toISOString()}>{formatDate(updatedDate, locale)}</time>
         </span>
       </>
     )
   }
-  <span> · </span>
+  <span aria-hidden="true"> · </span>
   <ul class="tags">
-    {tags.map((tag) => <li><a href={`${tagPrefix}/tags/${encodeURIComponent(tag)}`}>#{tagLabel(tag, locale)}</a></li>)}
+    {tags.map((tag) => <li><a href={`${localePrefix}/tags/${encodeURIComponent(tag)}/`}>#{tagLabel(tag, locale)}</a></li>)}
   </ul>
-  <span> · </span>
+  <span aria-hidden="true"> · </span>
   <span>{t("post.readingTime", locale, { min: minutes })}</span>
 </div>

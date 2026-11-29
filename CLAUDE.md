@@ -124,3 +124,4 @@ Two scopes with different rules.
 
 - `.claude/skills/` and `.agents/skills/` are mirror copies of installed skill bundles, pinned via `skills-lock.json`. Manage via the skills toolchain, not by hand-editing.
 - `.ai-notes/` holds drafts and AI working notes (e.g. `prompts.md`, the original Russian project brief).
+- **Code search** — search with `zg "<meaning>"` (semantic) or `zg --rg -F "<text>"` (exact text) before opening files. The index lives in the gitignored `.zvec-grep/`; rebuild it with `zg --index` after large changes.

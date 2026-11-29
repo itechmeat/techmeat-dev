@@ -1,0 +1,56 @@
+---
+// src/components/Breadcrumbs.astro
+import SchemaJsonLd from "./SchemaJsonLd.astro";
+import type { Locale } from "../i18n/config";
+import { t } from "../i18n/t";
+import { ensureTrailingSlash, resolveSite } from "../lib/site";
+
+export interface BreadcrumbItem {
+  label: string;
+  href?: string;
+  /** Emit in JSON-LD BreadcrumbList only; omit from the visible trail. */
+  schemaOnly?: boolean;
+}
+
+interface Props {
+  items: BreadcrumbItem[];
+  locale: Locale;
+}
+
+const { items, locale } = Astro.props;
+const site = resolveSite(Astro.site);
+const visibleItems = items.filter((item) => !item.schemaOnly);
+
+const itemListElement = items.map((item, idx) => {
+  const isLast = idx === items.length - 1;
+  const entry: Record<string, unknown> = {
+    "@type": "ListItem",
+    position: idx + 1,
+    name: item.label,
+  };
+  if (item.href && !isLast) {
+    entry.item = new URL(ensureTrailingSlash(item.href), site).toString();
+  }
+  return entry;
+});
+---
+
+<SchemaJsonLd type="BreadcrumbList" data={{ itemListElement }} />
+<nav class="breadcrumbs" aria-label={t("nav.breadcrumbLabel", locale)}>
+  <ol>
+    {
+      visibleItems.map((item, idx) => {
+        const isLastVisible = idx === visibleItems.length - 1;
+        return (
+          <li>
+            {item.href ? (
+              <a href={ensureTrailingSlash(item.href)}>{item.label}</a>
+            ) : (
+              <span aria-current={isLastVisible ? "page" : undefined}>{item.label}</span>
+            )}
+          </li>
+        );
+      })
+    }
+  </ol>
+</nav>

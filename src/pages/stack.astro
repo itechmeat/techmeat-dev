@@ -1,14 +1,21 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { defaultLocale } from "../i18n/config";
 import { t } from "../i18n/t";
 
 const locale = defaultLocale;
 const heading = t("nav.stack", locale);
 const description = t("stack.description", locale);
+
+const breadcrumbs = [
+  { label: t("nav.home", locale), href: "/" },
+  { label: heading },
+];
 ---
 
 <BaseLayout title={`${heading} — techmeat.dev`} description={description} ogImage="/posters/og/pages/stack.png">
+  <Breadcrumbs items={breadcrumbs} locale={locale} />
   <h1>{heading}</h1>
 
   <h2>Frontend</h2>

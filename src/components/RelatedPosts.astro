@@ -29,7 +29,7 @@ const validItems = items.flatMap((item) => {
       <ul>
         {validItems.map(({ item, data }) => (
           <li>
-            <a href={`${slugPrefix}/${item.slug}`}>{data.title}</a>
+            <a href={`${slugPrefix}/${item.slug}/`}>{data.title}</a>
           </li>
         ))}
       </ul>

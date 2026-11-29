@@ -10,16 +10,22 @@ interface Props {
   description: string;
   pubDate: Date;
   locale: Locale;
+  headingTag?: "h2" | "h3";
 }
 
-const { href, title, description, pubDate, locale } = Astro.props;
+const { href, title, description, pubDate, locale, headingTag = "h2" } = Astro.props;
+const Heading = headingTag;
 ---
 
 <article class="post-card">
-  <h2><a href={href}>{title}</a></h2>
+  <Heading><a href={href}>{title}</a></Heading>
   <p class="card-meta">
     <time datetime={pubDate.toISOString()}>{formatDate(pubDate, locale)}</time>
   </p>
   <p>{description}</p>
-  <p><a href={href}>{t("post.readMore", locale)}</a></p>
+  <p>
+    <a href={href}>
+      {t("post.readMore", locale)}<span class="sr-only">: {title}</span>
+    </a>
+  </p>
 </article>

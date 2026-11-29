@@ -62,8 +62,8 @@ function isoDate(date: Date): string {
 
 function postPageUrl(slug: string, locale: Locale): string {
   return locale === defaultLocale
-    ? `${SITE_URL}/posts/${slug}`
-    : `${SITE_URL}/${locale}/posts/${slug}`;
+    ? `${SITE_URL}/posts/${slug}/`
+    : `${SITE_URL}/${locale}/posts/${slug}/`;
 }
 
 function postMarkdownUrl(slug: string, locale: Locale): string {

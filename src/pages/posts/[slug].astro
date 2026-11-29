@@ -1,6 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import PostMeta from "../../components/PostMeta.astro";
 import RelatedPosts from "../../components/RelatedPosts.astro";
 import SchemaJsonLd from "../../components/SchemaJsonLd.astro";
@@ -11,7 +12,7 @@ import { t } from "../../i18n/t";
 import { tagLabel } from "../../i18n/tags";
 import { resolveOgImage } from "../../lib/resolveOgImage";
 import { isVisiblePost } from "../../lib/postVisibility";
-import { AUTHOR, resolveSite } from "../../lib/site";
+import { AUTHOR, blogId, resolveSite } from "../../lib/site";
 import { tagsToAboutThings } from "../../lib/tagEntities";
 
 const locale = defaultLocale;
@@ -49,13 +50,17 @@ const availableLocales = Array.from(
   ),
 );
 
-const related = relatedPosts(
-  { slug, tags: entry.data.tags },
-  allEn
-    .filter((p) => p.id.split("/")[0] !== slug)
-    .map((p) => ({ slug: p.id.split("/")[0], tags: p.data.tags, pubDate: p.data.pubDate })),
-  3,
-);
+const otherPosts = allEn
+  .filter((p) => p.id.split("/")[0] !== slug)
+  .map((p) => ({ slug: p.id.split("/")[0], tags: p.data.tags, pubDate: p.data.pubDate }));
+
+const tagRelated = relatedPosts({ slug, tags: entry.data.tags }, otherPosts, 3);
+const relatedSlugs = new Set(tagRelated.map((r) => r.slug));
+const fallbackRelated = otherPosts
+  .filter((p) => !relatedSlugs.has(p.slug))
+  .sort((a, b) => b.pubDate.getTime() - a.pubDate.getTime())
+  .slice(0, Math.max(0, 3 - tagRelated.length));
+const related = [...tagRelated, ...fallbackRelated];
 
 const prNumber = entry.data.prNumber;
 const prUrl = prNumber ? resolvePrUrl(prNumber, entry.data.prFileId) : undefined;
@@ -68,7 +73,8 @@ const ogImage = resolveOgImage({
 });
 
 const site = resolveSite(Astro.site);
-const canonicalUrl = new URL(`/posts/${slug}`, site).toString();
+const canonicalUrl = new URL(`/posts/${slug}/`, site).toString();
+const ogImageUrl = new URL(ogImage, site).toString();
 const keywords = entry.data.tags.map((tag) => tagLabel(tag, locale)).join(", ");
 
 const publishedTime = entry.data.pubDate.toISOString();
@@ -76,18 +82,31 @@ const modifiedTime = (entry.data.updatedDate ?? entry.data.pubDate).toISOString(
 const localizedTags = entry.data.tags.map((tag) => tagLabel(tag, locale));
 
 const aboutThings = tagsToAboutThings(entry.data.tags);
-const articleSchema = {
+const blogPostingSchema = {
+  "@id": `${canonicalUrl}#article`,
   headline: entry.data.title,
   description: entry.data.description,
+  url: canonicalUrl,
+  image: ogImageUrl,
   datePublished: publishedTime,
   dateModified: modifiedTime,
   author: AUTHOR,
   publisher: AUTHOR,
+  isPartOf: { "@id": blogId(locale, site) },
   keywords,
   inLanguage: locale,
-  mainEntityOfPage: canonicalUrl,
+  mainEntityOfPage: {
+    "@type": "WebPage",
+    "@id": canonicalUrl,
+  },
   ...(aboutThings.length > 0 && { about: aboutThings }),
 };
+
+const breadcrumbs = [
+  { label: t("nav.home", locale), href: "/" },
+  { label: t("nav.posts", locale), href: "/posts/" },
+  { label: entry.data.title, schemaOnly: true },
+];
 ---
 
 <BaseLayout
@@ -97,11 +116,11 @@ const articleSchema = {
   ogImage={ogImage}
   ogType="article"
   articleData={{ publishedTime, modifiedTime, tags: localizedTags }}
-  keywords={keywords}
   availableLocales={availableLocales}
   markdownUrl={`/posts/${slug}.md`}
 >
-  <SchemaJsonLd type="Article" data={articleSchema} />
+  <SchemaJsonLd type="BlogPosting" data={blogPostingSchema} />
+  <Breadcrumbs items={breadcrumbs} locale={locale} />
   <article class="post">
     <h1>{entry.data.title}</h1>
     <PostMeta

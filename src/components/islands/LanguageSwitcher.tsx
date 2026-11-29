@@ -19,7 +19,8 @@ export default function LanguageSwitcher(props: Props) {
   const switchTo = (target: Locale) => {
     if (target === props.currentLocale) return;
     const path = stripLocale(props.pathname, props.currentLocale);
-    const next = target === "en" ? path : `/${target}${path === "/" ? "" : path}`;
+    const normalizedPath = path === "/" ? "/" : path.endsWith("/") ? path : `${path}/`;
+    const next = target === "en" ? normalizedPath : `/${target}${normalizedPath}`;
     window.location.assign(next || "/");
   };
 

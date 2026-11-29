@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { defaultLocale } from "../../i18n/config";
 import { t } from "../../i18n/t";
 import { tagLabel } from "../../i18n/tags";
@@ -8,6 +9,7 @@ import { isVisiblePost } from "../../lib/postVisibility";
 
 const locale = defaultLocale;
 const heading = t("tags.indexHeading", locale);
+const description = t("tags.indexDescription", locale);
 
 const all = await getCollection("posts", ({ data }) => data.locale === locale && isVisiblePost(data));
 const counts = new Map<string, number>();
@@ -17,15 +19,21 @@ for (const entry of all) {
 const tags = Array.from(counts.entries()).sort(
   (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]),
 );
+
+const breadcrumbs = [
+  { label: t("nav.home", locale), href: "/" },
+  { label: heading },
+];
 ---
 
-<BaseLayout title={`${heading} — techmeat.dev`} description={heading} ogImage="/posters/og/pages/tags.png">
+<BaseLayout title={`${heading} — techmeat.dev`} description={description} ogImage="/posters/og/pages/tags.png">
+  <Breadcrumbs items={breadcrumbs} locale={locale} />
   <h1>{heading}</h1>
   <ul class="tag-list">
     {
       tags.map(([slug, count]) => (
         <li>
-          <a href={`/tags/${encodeURIComponent(slug)}`}>#{tagLabel(slug, locale)}</a>
+          <a href={`/tags/${encodeURIComponent(slug)}/`}>#{tagLabel(slug, locale)}</a>
           <span class="tag-count">{count}</span>
         </li>
       ))

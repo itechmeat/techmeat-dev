@@ -5,7 +5,7 @@
   "url": "https://techmeat.dev",
   "type": "personal-blog",
   "primary_language": "en",
-  "available_languages": ["en", "es", "fr", "de", "pt", "ru", "ar", "hi", "zh", "bn"],
+  "available_languages": ["en", "es", "fr", "de", "pt", "ru", "sr", "tr", "ar", "hi", "zh", "bn"],
   "canonical_policy": "All translated pages set <link rel=\"canonical\"> to the English version of the same article.",
   "author": {
     "name": "Sergey Eroshenkov",
