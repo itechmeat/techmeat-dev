@@ -5,7 +5,7 @@ pubDate: 2026-05-24
 locale: es
 tags: [dark-factory, open-second-brain, startit, demo, hermes, agents]
 prNumber: 8
-ogImage: "/posters/og/posts/building-techmeat-dev-with-coding-agents.png"
+ogImage: "/posters/og/posts/dark-factory-and-open-second-brain-at-startit.png"
 prFileId: ad99c2eae59ac00740d7c8421a7ae23a3b3298024e72b673d0f2e41a87f57af2
 ---
 

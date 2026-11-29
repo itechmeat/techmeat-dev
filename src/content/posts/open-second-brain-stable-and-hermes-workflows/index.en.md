@@ -20,7 +20,7 @@ Open Second Brain now has a stable version. For me this is an important psycholo
 
 The public contracts are less shaky now. Hermes can connect O2B as a native memory provider, not as a sidecar hack. Hermes on my laptop, Hermes on a VPS, Claude Code, Codex, and other runtimes can look into the same Markdown vault without losing accumulated rules, preferences, and decision traces.
 
-I already wrote why this matters in the post about [building OpenSecondBrain](/en/posts/how-i-built-open-second-brain/). In short: agentic development quickly runs into a memory problem. Not “what was in the model’s last answer”, but what we decided a week ago, which rules I have repeated five times, which artifacts already exist, where the project context lives, and which conclusions must survive the next compaction.
+I already wrote why this matters in the post about [building OpenSecondBrain](/posts/how-i-built-open-second-brain/). In short: agentic development quickly runs into a memory problem. Not “what was in the model’s last answer”, but what we decided a week ago, which rules I have repeated five times, which artifacts already exist, where the project context lives, and which conclusions must survive the next compaction.
 
 O2B solves this in a very grounded way: an Obsidian-compatible vault, plain Markdown, `Brain/`, deterministic CLI/MCP tools, `dream` passes, staged memory application, rollback, search, daily notes, preferences, and pinned context. No hidden SaaS brain that needs extra trust. The files are mine.
 
@@ -50,7 +50,7 @@ What matters is that someone external installed it in a clean environment, gave 
 
 Looking at Dark Factory as a whole, I have already automated pieces that used to be the most boring manual work.
 
-I can give Hermes a project idea in Telegram. It asks clarifying questions, breaks the work into stages, creates documents, moves cards through Kanban, sends review to another profile, fixes comments, deploys the result, and writes important events into memory. This is the same cycle I showed in the post about the [first Dark Factory workflow](/en/posts/how-i-built-the-first-dark-fabric-workflow/) and later at [Startit](/en/posts/dark-factory-and-open-second-brain-at-startit/).
+I can give Hermes a project idea in Telegram. It asks clarifying questions, breaks the work into stages, creates documents, moves cards through Kanban, sends review to another profile, fixes comments, deploys the result, and writes important events into memory. This is the same cycle I showed in the post about the [first Dark Factory workflow](/posts/how-i-built-the-first-dark-fabric-workflow/) and later at [Startit](/posts/dark-factory-and-open-second-brain-at-startit/).
 
 Here is another video from the same line of experiments.
 

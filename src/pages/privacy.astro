@@ -1,14 +1,25 @@
 ---
 // src/pages/privacy.astro
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { defaultLocale } from "../i18n/config";
+import { t } from "../i18n/t";
+
+const locale = defaultLocale;
+const breadcrumbs = [
+  { label: t("nav.home", locale), href: "/" },
+  { label: t("footer.privacy", locale) },
+];
 ---
 
 <BaseLayout
   title="Privacy — techmeat.dev"
   description="Privacy notice for techmeat.dev."
   locale="en"
+  availableLocales={["en"]}
   showLanguageSwitcher={false}
 >
+  <Breadcrumbs items={breadcrumbs} locale={locale} />
   <h1>Privacy</h1>
   <p>
     This site uses

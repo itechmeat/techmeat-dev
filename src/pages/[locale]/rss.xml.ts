@@ -26,7 +26,7 @@ export async function GET(context: APIContext) {
         title: post.data.title,
         description: post.data.description,
         pubDate: post.data.pubDate,
-        link: `/${locale}/posts/${post.id.split("/")[0]}`,
+        link: `/${locale}/posts/${post.id.split("/")[0]}/`,
       })),
   });
 }

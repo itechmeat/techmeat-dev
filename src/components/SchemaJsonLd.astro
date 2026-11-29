@@ -1,23 +1,51 @@
 ---
 // src/components/SchemaJsonLd.astro
-interface Props {
-  type: "Article" | "WebSite" | "ProfilePage";
-  data: Record<string, unknown>;
-}
+type SchemaType =
+  | "Article"
+  | "BlogPosting"
+  | "WebSite"
+  | "Blog"
+  | "ProfilePage"
+  | "BreadcrumbList";
 
-const { type, data } = Astro.props;
-const requiredProperties: Record<Props["type"], string[]> = {
+type Props =
+  | {
+      type: SchemaType;
+      data: Record<string, unknown>;
+      graph?: undefined;
+    }
+  | {
+      type?: undefined;
+      data?: undefined;
+      graph: Record<string, unknown>[];
+    };
+
+const props = Astro.props;
+const requiredProperties: Record<SchemaType, string[]> = {
   Article: ["headline", "author", "datePublished"],
+  BlogPosting: ["headline", "author", "datePublished", "image"],
   WebSite: ["name", "url"],
+  Blog: ["name", "url"],
   ProfilePage: ["mainEntity"],
+  BreadcrumbList: ["itemListElement"],
 };
-const missing = requiredProperties[type].filter((key) => data[key] == null || data[key] === "");
 
-if (missing.length > 0) {
-  throw new Error(`SchemaJsonLd ${type} is missing required field(s): ${missing.join(", ")}`);
+let payload: Record<string, unknown>;
+if (props.graph) {
+  if (props.graph.length === 0) {
+    throw new Error("SchemaJsonLd graph must contain at least one entity");
+  }
+  payload = { "@context": "https://schema.org", "@graph": props.graph };
+} else {
+  const { type, data } = props;
+  const missing = requiredProperties[type].filter((key) => data[key] == null || data[key] === "");
+  if (missing.length > 0) {
+    throw new Error(`SchemaJsonLd ${type} is missing required field(s): ${missing.join(", ")}`);
+  }
+  payload = { ...data, "@context": "https://schema.org", "@type": type };
 }
 
-const json = JSON.stringify({ ...data, "@context": "https://schema.org", "@type": type })
+const json = JSON.stringify(payload)
   .replace(/</g, "\\u003c")
   .replace(/>/g, "\\u003e")
   .replace(/&/g, "\\u0026");

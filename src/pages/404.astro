@@ -9,12 +9,15 @@ const locale = defaultLocale;
 <BaseLayout
   title={`${t("404.title", locale)} — techmeat.dev`}
   description={t("404.body", locale)}
+  noindex={true}
 >
   <h1>{t("404.title", locale)}</h1>
   <p class="page-lede">{t("404.body", locale)}</p>
   <p>
     <a href="/">{t("404.linkHome", locale)}</a>
     <span aria-hidden="true"> · </span>
-    <a href="/posts">{t("404.linkPosts", locale)}</a>
+    <a href="/posts/">{t("404.linkPosts", locale)}</a>
+    <span aria-hidden="true"> · </span>
+    <a href="/about/">{t("nav.about", locale)}</a>
   </p>
 </BaseLayout>

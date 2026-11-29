@@ -4,7 +4,7 @@ description: "قصة open-second-brain: كيف اجتمع Hermes على خادم
 pubDate: 2026-05-09
 locale: ar
 tags: [second-brain, dark-factory, hermes, openclaw, claude-code, codex]
-ogImage: "/posters/og/posts/building-techmeat-dev-with-coding-agents.png"
+ogImage: "/posters/og/posts/how-i-built-open-second-brain.png"
 prFileId: 8af4dc040253061bb97c94b6966a21b943dfa4d01e27842f6b99611083a918d4
 ---
 

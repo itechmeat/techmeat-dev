@@ -4,7 +4,7 @@ description: "Priča o open-second-brain: kako su Hermes na VPS-u, Obsidian, MCP
 pubDate: 2026-05-09
 locale: sr
 tags: [second-brain, dark-factory, hermes, openclaw, claude-code, codex]
-ogImage: "/posters/og/posts/building-techmeat-dev-with-coding-agents.png"
+ogImage: "/posters/og/posts/how-i-built-open-second-brain.png"
 prFileId: 145afac48f95d2f8e5af5a3f4af2da00d95d4cd290d815604f6a33418b672311
 ---
 

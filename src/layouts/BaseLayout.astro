@@ -15,7 +15,14 @@ import {
   type Locale,
 } from "../i18n/config";
 import { t } from "../i18n/t";
-import { AUTHOR, SITE_NAME, SITE_URL, TWITTER_HANDLE, resolveSite } from "../lib/site";
+import {
+  AUTHOR,
+  SITE_NAME,
+  SITE_URL,
+  TWITTER_HANDLE,
+  ensureTrailingSlash,
+  resolveSite,
+} from "../lib/site";
 
 
 interface ArticleData {
@@ -32,10 +39,10 @@ interface Props {
   ogImage?: string;
   ogType?: "website" | "article";
   articleData?: ArticleData;
-  keywords?: string;
   availableLocales?: Locale[];
   showLanguageSwitcher?: boolean;
   markdownUrl?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -46,22 +53,26 @@ const {
   ogImage,
   ogType = "website",
   articleData,
-  keywords,
   availableLocales,
   showLanguageSwitcher = true,
   markdownUrl,
+  noindex = false,
 } = Astro.props;
 const currentLocale = (locale ?? Astro.currentLocale ?? "en") as Locale;
 const cfToken = import.meta.env.PUBLIC_CF_ANALYTICS_TOKEN;
 const webmcpOriginTrialToken = import.meta.env.PUBLIC_WEBMCP_ORIGIN_TRIAL_TOKEN;
 const site = resolveSite(Astro.site);
 
+// Locales whose scripts fall back to system sans (Multilingual Equality Rule in
+// DESIGN.md / global.css) never render Source Serif 4 Variable, so skip preloading it.
+const nonSerifLocales: ReadonlySet<Locale> = new Set(["ar", "hi", "zh", "bn"]);
+
 function stripLocalePrefix(pathname: string, locale: Locale): string {
-  if (locale === "en") return pathname;
+  if (locale === "en") return ensureTrailingSlash(pathname);
   const prefix = `/${locale}`;
   if (pathname === prefix || pathname === `${prefix}/`) return "/";
-  if (pathname.startsWith(`${prefix}/`)) return pathname.slice(prefix.length);
-  return pathname;
+  if (pathname.startsWith(`${prefix}/`)) return ensureTrailingSlash(pathname.slice(prefix.length));
+  return ensureTrailingSlash(pathname);
 }
 
 const logicalPath = stripLocalePrefix(Astro.url.pathname, currentLocale);
@@ -72,9 +83,9 @@ const logicalPath = stripLocalePrefix(Astro.url.pathname, currentLocale);
 // follow og:url to the English page and surface English metadata in shares
 // of non-English pages.
 const canonicalUrl = canonical
-  ? new URL(canonical, site).toString()
+  ? new URL(ensureTrailingSlash(canonical), site).toString()
   : new URL(logicalPath, site).toString();
-const currentUrl = new URL(Astro.url.pathname, site).toString();
+const currentUrl = new URL(ensureTrailingSlash(Astro.url.pathname), site).toString();
 
 const ogImageUrl = ogImage
   ? new URL(ogImage, site).toString()
@@ -87,14 +98,17 @@ const hreflangLocales =
 
 function localeUrl(target: Locale): string {
   if (target === defaultLocale) return new URL(logicalPath, site).toString();
-  const path = logicalPath === "/" ? "" : logicalPath;
+  const path = logicalPath === "/" ? "/" : logicalPath;
   return new URL(`/${target}${path}`, site).toString();
 }
 
-const hreflangLinks = hreflangLocales.map((l) => ({
-  hreflang: l,
-  href: localeUrl(l),
-}));
+const emitHreflang = !noindex && hreflangLocales.length > 1;
+const hreflangLinks = emitHreflang
+  ? hreflangLocales.map((l) => ({
+      hreflang: l,
+      href: localeUrl(l),
+    }))
+  : [];
 const xDefaultUrl = localeUrl(defaultLocale);
 
 const rssHref =
@@ -110,6 +124,7 @@ const articleAuthorUrl = `${SITE_URL}/about/`;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     {webmcpOriginTrialToken && (
       <meta http-equiv="origin-trial" content={webmcpOriginTrialToken} />
     )}
@@ -117,13 +132,15 @@ const articleAuthorUrl = `${SITE_URL}/about/`;
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link
-      rel="preload"
-      as="font"
-      type="font/woff2"
-      href={sourceSerifLatin}
-      crossorigin="anonymous"
-    />
+    {!nonSerifLocales.has(currentLocale) && (
+      <link
+        rel="preload"
+        as="font"
+        type="font/woff2"
+        href={sourceSerifLatin}
+        crossorigin="anonymous"
+      />
+    )}
     {currentLocale === "ru" && (
       <link
         rel="preload"
@@ -133,7 +150,7 @@ const articleAuthorUrl = `${SITE_URL}/about/`;
         crossorigin="anonymous"
       />
     )}
-    <link rel="canonical" href={canonicalUrl} />
+    {!noindex && <link rel="canonical" href={canonicalUrl} />}
     <link rel="alternate" type="application/rss+xml" title={rssTitle} href={rssHref} />
     {markdownUrl && (
       <link rel="alternate" type="text/markdown" href={markdownUrl} />
@@ -141,10 +158,9 @@ const articleAuthorUrl = `${SITE_URL}/about/`;
     {hreflangLinks.map((link) => (
       <link rel="alternate" hreflang={link.hreflang} href={link.href} />
     ))}
-    <link rel="alternate" hreflang="x-default" href={xDefaultUrl} />
+    {emitHreflang && <link rel="alternate" hreflang="x-default" href={xDefaultUrl} />}
     <title>{title}</title>
     <meta name="description" content={description} />
-    {keywords && <meta name="keywords" content={keywords} />}
     <meta name="author" content={AUTHOR.name} />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:title" content={title} />

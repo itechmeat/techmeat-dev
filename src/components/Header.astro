@@ -23,14 +23,15 @@ const homeHref = locale === "en" ? "/" : `/${locale}/`;
 const navPrefix = locale === "en" ? "" : `/${locale}`;
 
 const navItems = [
-  { href: `${navPrefix}/posts`, key: "nav.posts" as const },
-  { href: `${navPrefix}/about`, key: "nav.about" as const },
-  { href: `${navPrefix}/stack`, key: "nav.stack" as const },
+  { href: `${navPrefix}/posts/`, key: "nav.posts" as const },
+  { href: `${navPrefix}/about/`, key: "nav.about" as const },
+  { href: `${navPrefix}/stack/`, key: "nav.stack" as const },
 ];
 
 function isActive(href: string): boolean {
-  if (pathname === href || pathname === `${href}/`) return true;
-  return pathname.startsWith(`${href}/`);
+  const bare = href.endsWith("/") ? href.slice(0, -1) : href;
+  if (pathname === bare || pathname === href) return true;
+  return pathname.startsWith(href);
 }
 ---
 

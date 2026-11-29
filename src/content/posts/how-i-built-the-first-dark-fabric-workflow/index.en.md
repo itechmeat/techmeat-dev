@@ -8,7 +8,7 @@ ogImage: "/posters/og/posts/how-i-built-the-first-dark-fabric-workflow.png"
 prFileId: e52425e3a87db49774573985a8c00ac3507c4d5cab4b71e90843e2fefbe65422
 ---
 
-In my [previous post](/en/posts/how-i-built-open-second-brain/) I wrote about OpenSecondBrain — the memory layer AI agents rely on. Memory is only half the story. The other half is the process itself: who does what, who reviews whom, what counts as "done", and how all of it kicks off with a single phrase in chat.
+In my [previous post](/posts/how-i-built-open-second-brain/) I wrote about OpenSecondBrain — the memory layer AI agents rely on. Memory is only half the story. The other half is the process itself: who does what, who reviews whom, what counts as "done", and how all of it kicks off with a single phrase in chat.
 
 Today I launched the first working version: the `new-project` workflow. I bring an idea to Telegram, and what comes out is a fully scaffolded project with documents, design, plan, and a real public page.
 

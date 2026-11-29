@@ -1,10 +1,11 @@
 ---
 import { Icon } from "astro-icon/components";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import SchemaJsonLd from "../../components/SchemaJsonLd.astro";
 import { locales, defaultLocale, type Locale } from "../../i18n/config";
 import { t } from "../../i18n/t";
-import { AUTHOR, resolveSite } from "../../lib/site";
+import { AUTHOR, WEBSITE_ID, resolveSite } from "../../lib/site";
 
 export async function getStaticPaths() {
   return locales
@@ -14,21 +15,30 @@ export async function getStaticPaths() {
 
 const locale = Astro.params.locale as Locale;
 const heading = t("nav.about", locale);
+const pageTitle = t("about.title", locale);
 const description = t("about.description", locale);
 const site = resolveSite(Astro.site);
-const aboutUrl = new URL("/about/", site).toString();
+const aboutUrl = new URL(`/${locale}/about/`, site).toString();
 
 const profileSchema = {
-  name: heading,
+  "@id": aboutUrl,
+  name: pageTitle,
   description,
   url: aboutUrl,
   inLanguage: locale,
+  isPartOf: { "@id": WEBSITE_ID },
   mainEntity: AUTHOR,
 };
+
+const breadcrumbs = [
+  { label: t("nav.home", locale), href: `/${locale}/` },
+  { label: heading },
+];
 ---
 
-<BaseLayout title={`${heading} — techmeat.dev`} description={description} locale={locale} ogImage="/posters/og/pages/about.png">
+<BaseLayout title={`${pageTitle} — techmeat.dev`} description={description} locale={locale} ogImage="/posters/og/pages/about.png">
   <SchemaJsonLd type="ProfilePage" data={profileSchema} />
+  <Breadcrumbs items={breadcrumbs} locale={locale} />
   <h1>{heading}</h1>
   {
     locale === "ru" ? (

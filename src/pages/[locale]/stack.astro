@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { locales, defaultLocale, type Locale } from "../../i18n/config";
 import { t } from "../../i18n/t";
 
@@ -12,9 +13,15 @@ export async function getStaticPaths() {
 const locale = Astro.params.locale as Locale;
 const heading = t("nav.stack", locale);
 const description = t("stack.description", locale);
+
+const breadcrumbs = [
+  { label: t("nav.home", locale), href: `/${locale}/` },
+  { label: heading },
+];
 ---
 
 <BaseLayout title={`${heading} — techmeat.dev`} description={description} locale={locale} ogImage="/posters/og/pages/stack.png">
+  <Breadcrumbs items={breadcrumbs} locale={locale} />
   <h1>{heading}</h1>
   {
     locale === "ru" ? (

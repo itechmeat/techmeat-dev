@@ -1,5 +1,5 @@
 {
-  "version": "2.11",
+  "version": "2.25",
   "children": [
     {
       "type": "frame",
@@ -1059,6 +1059,162 @@
           }
         }
       ]
+    },
+    {
+      "type": "frame",
+      "id": "e874QL",
+      "x": 5800,
+      "y": 1430,
+      "name": "Posts",
+      "fill": "#FFFFFF00",
+      "gap": 80,
+      "children": [
+        {
+          "id": "L2zxvh",
+          "type": "ref",
+          "ref": "d6WmVB",
+          "name": "06 Dark Factory Got Its Next Layer",
+          "descendants": {
+            "yFCFw": {
+              "fill": "#74787eff"
+            },
+            "vldwr": {
+              "content": "06"
+            },
+            "Gwhpd": {
+              "content": "Dark Factory"
+            },
+            "x7YX7S": {
+              "content": "Got Its Next Layer"
+            },
+            "WFt1u": {
+              "content": "June 16, 2026"
+            },
+            "D2X07m": {
+              "content": "#second-brain · #dark-factory ·\n#hermes · #workflows · #agents",
+              "textGrowth": "fixed-width-height",
+              "width": 932,
+              "height": 224,
+              "x": 0,
+              "y": 86
+            },
+            "z3GUZ": {
+              "enabled": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "IrQT2",
+      "x": 6960,
+      "y": 1430,
+      "name": "Posts",
+      "fill": "#FFFFFF00",
+      "gap": 80,
+      "children": [
+        {
+          "id": "FiZnz",
+          "type": "ref",
+          "ref": "d6WmVB",
+          "name": "07 Muscle Memory for Coding Agents",
+          "descendants": {
+            "yFCFw": {
+              "fill": "#74787eff"
+            },
+            "vldwr": {
+              "content": "07"
+            },
+            "Gwhpd": {
+              "content": "Muscle Memory"
+            },
+            "x7YX7S": {
+              "content": "for Coding Agents"
+            },
+            "WFt1u": {
+              "content": "November 29, 2026"
+            },
+            "D2X07m": {
+              "content": "#second-brain · #playbooks ·\n#agents · #memory · #workflows",
+              "textGrowth": "fixed-width-height",
+              "width": 932,
+              "height": 224,
+              "x": 0,
+              "y": 86
+            },
+            "z3GUZ": {
+              "enabled": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Wwftu",
+      "type": "ref",
+      "ref": "e4Zd4",
+      "name": "06 Dark Factory Got Its Next Layer (wide)",
+      "x": 0,
+      "y": 7120,
+      "descendants": {
+        "CrwU5": {
+          "content": "06"
+        },
+        "w98LjB": {
+          "content": "Dark Factory"
+        },
+        "w1luCY": {
+          "content": "Got Its Next Layer"
+        },
+        "CY8fm": {
+          "content": "June 16, 2026"
+        },
+        "Igd9v": {
+          "enabled": false
+        },
+        "FTrZW": {
+          "content": "#second-brain · #dark-factory ·\n#hermes · #workflows · #agents",
+          "width": 699,
+          "height": 114,
+          "x": 0,
+          "y": 58,
+          "textGrowth": "fixed-width-height"
+        }
+      }
+    },
+    {
+      "id": "drmXm",
+      "type": "ref",
+      "ref": "e4Zd4",
+      "name": "07 Muscle Memory for Coding Agents (wide)",
+      "x": 0,
+      "y": 7830,
+      "descendants": {
+        "CrwU5": {
+          "content": "07"
+        },
+        "w98LjB": {
+          "content": "Muscle Memory"
+        },
+        "w1luCY": {
+          "content": "for Coding Agents"
+        },
+        "CY8fm": {
+          "content": "November 29, 2026"
+        },
+        "Igd9v": {
+          "enabled": false
+        },
+        "FTrZW": {
+          "content": "#second-brain · #playbooks ·\n#agents · #memory · #workflows",
+          "width": 699,
+          "height": 114,
+          "x": 0,
+          "y": 58,
+          "textGrowth": "fixed-width-height"
+        }
+      }
     }
   ],
   "variables": {
