@@ -1,1220 +1,1277 @@
 {
-  "version": "2.25",
+  "version": "2.28",
   "children": [
     {
-      "type": "frame",
-      "id": "d6WmVB",
-      "x": -1500,
-      "y": 0,
-      "name": "PosterMaster (component)",
-      "reusable": true,
-      "clip": true,
-      "width": 1080,
-      "height": 1350,
-      "fill": "$color-surface",
-      "layout": "none",
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
       "children": [
         {
-          "type": "text",
-          "id": "yFCFw",
-          "x": 96,
-          "y": 96,
-          "name": "mWordmark",
-          "fill": "$color-text-muted",
-          "content": "techmeat.dev",
-          "fontFamily": "Newsreader",
-          "fontSize": 80,
-          "fontWeight": "500",
-          "letterSpacing": -1.2
-        },
-        {
-          "type": "text",
-          "id": "vldwr",
-          "x": 60,
-          "y": 200,
-          "name": "mBackdrop",
-          "fill": "$color-surface-sunken",
-          "textGrowth": "fixed-width",
-          "width": 1000,
-          "content": "01",
-          "lineHeight": 0.85,
-          "fontFamily": "Newsreader",
-          "fontSize": 920,
-          "fontWeight": "500",
-          "letterSpacing": -40
-        },
-        {
           "type": "frame",
-          "id": "e62pLp",
-          "x": 96,
-          "y": 600,
-          "name": "mHeadFrame",
-          "fill": "#FFFFFF00",
-          "layout": "vertical",
+          "id": "d6WmVB",
+          "x": -1500,
+          "y": 0,
+          "name": "PosterMaster (component)",
+          "width": 1080,
+          "height": 1350,
+          "fill": "$color-surface",
+          "reusable": true,
+          "layout": "none",
+          "clip": true,
           "children": [
             {
               "type": "text",
-              "id": "Gwhpd",
-              "name": "mHead1",
-              "fill": "$color-text",
-              "content": "Headline line one",
-              "lineHeight": 1.05,
+              "id": "yFCFw",
+              "x": 96,
+              "y": 96,
+              "name": "mWordmark",
+              "fill": "$color-text-muted",
               "fontFamily": "Newsreader",
-              "fontSize": 108,
+              "fontSize": 80,
               "fontWeight": "500",
-              "letterSpacing": -3
+              "letterSpacing": -1.2,
+              "content": "techmeat.dev"
             },
             {
               "type": "text",
-              "id": "x7YX7S",
-              "name": "mHead2",
-              "fill": "$color-text",
-              "content": "Headline line two",
-              "lineHeight": 1.05,
+              "id": "vldwr",
+              "x": 60,
+              "y": 200,
+              "name": "mBackdrop",
+              "width": 1000,
+              "fill": "$color-surface-sunken",
               "fontFamily": "Newsreader",
-              "fontSize": 108,
+              "fontSize": 920,
               "fontWeight": "500",
-              "letterSpacing": -3
+              "letterSpacing": -40,
+              "lineHeight": 0.85,
+              "content": "01",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "e62pLp",
+              "x": 96,
+              "y": 600,
+              "name": "mHeadFrame",
+              "fill": "#FFFFFF00",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Gwhpd",
+                  "name": "mHead1",
+                  "fill": "$color-text",
+                  "fontFamily": "Newsreader",
+                  "fontSize": 108,
+                  "fontWeight": "500",
+                  "letterSpacing": -3,
+                  "lineHeight": 1.05,
+                  "content": "Headline line one"
+                },
+                {
+                  "type": "text",
+                  "id": "x7YX7S",
+                  "name": "mHead2",
+                  "fill": "$color-text",
+                  "fontFamily": "Newsreader",
+                  "fontSize": 108,
+                  "fontWeight": "500",
+                  "letterSpacing": -3,
+                  "lineHeight": 1.05,
+                  "content": "Headline line two"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oLXRg",
+              "x": 96,
+              "y": 1010,
+              "name": "mMetaFrame",
+              "fill": "#FFFFFF00",
+              "layout": "vertical",
+              "gap": 18,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WFt1u",
+                  "name": "mMeta1",
+                  "fill": "$color-text",
+                  "fontFamily": "Inter",
+                  "fontSize": 56,
+                  "fontWeight": "500",
+                  "letterSpacing": -0.6,
+                  "content": "Meta line one"
+                },
+                {
+                  "type": "text",
+                  "id": "D2X07m",
+                  "name": "mMeta2",
+                  "fill": "$color-text-muted",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 48,
+                  "fontWeight": "500",
+                  "letterSpacing": 0.4,
+                  "content": "Meta line two"
+                },
+                {
+                  "type": "text",
+                  "id": "z3GUZ",
+                  "name": "mMeta3",
+                  "fill": "$color-text-muted",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 48,
+                  "fontWeight": "500",
+                  "letterSpacing": 0.4,
+                  "content": "Meta line three"
+                }
+              ]
             }
           ]
         },
         {
           "type": "frame",
-          "id": "oLXRg",
-          "x": 96,
-          "y": 1010,
-          "name": "mMetaFrame",
+          "id": "C7s8B",
+          "x": 0,
+          "y": 0,
+          "name": "Pages",
           "fill": "#FFFFFF00",
-          "layout": "vertical",
-          "gap": 18,
+          "gap": 80,
+          "children": [
+            {
+              "id": "R3NEFV",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "Home",
+              "descendants": {
+                "vldwr": {
+                  "content": "ai",
+                  "x": 107,
+                  "y": 118,
+                  "fontSize": 1260
+                },
+                "Gwhpd": {
+                  "content": "Building real projects",
+                  "fontSize": 96,
+                  "letterSpacing": -2.6
+                },
+                "x7YX7S": {
+                  "content": "with AI-assisted coding",
+                  "fontSize": 96,
+                  "letterSpacing": -2.6
+                },
+                "WFt1u": {
+                  "content": "Sergey Eroshenkov"
+                },
+                "D2X07m": {
+                  "content": "Writing code since 2006"
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "oKsZn",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "Posts archive",
+              "descendants": {
+                "vldwr": {
+                  "content": "P"
+                },
+                "Gwhpd": {
+                  "content": "Archive",
+                  "fontSize": 200,
+                  "letterSpacing": -6
+                },
+                "x7YX7S": {
+                  "enabled": false
+                },
+                "WFt1u": {
+                  "content": "Every article, every locale"
+                },
+                "D2X07m": {
+                  "content": "Since April 2026"
+                },
+                "z3GUZ": {
+                  "content": "#ai-coding · #astro · #bun"
+                }
+              }
+            },
+            {
+              "id": "jYdwT",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "Tags index",
+              "descendants": {
+                "vldwr": {
+                  "content": "#"
+                },
+                "Gwhpd": {
+                  "content": "Tags",
+                  "fontSize": 200,
+                  "letterSpacing": -6
+                },
+                "x7YX7S": {
+                  "enabled": false
+                },
+                "WFt1u": {
+                  "content": "Topics across the archive"
+                },
+                "D2X07m": {
+                  "content": "3 topics indexed"
+                },
+                "z3GUZ": {
+                  "content": "#ai-coding · #astro · #bun"
+                }
+              }
+            },
+            {
+              "id": "oSwzJ",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "About",
+              "descendants": {
+                "vldwr": {
+                  "content": "@"
+                },
+                "Gwhpd": {
+                  "content": "About",
+                  "fontSize": 200,
+                  "letterSpacing": -6
+                },
+                "x7YX7S": {
+                  "enabled": false
+                },
+                "WFt1u": {
+                  "content": "Sergey Eroshenkov"
+                },
+                "D2X07m": {
+                  "content": "Software engineer · Frontend"
+                },
+                "z3GUZ": {
+                  "content": "@techmeat · since 2006"
+                }
+              }
+            },
+            {
+              "id": "z6aFmv",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "Stack",
+              "descendants": {
+                "vldwr": {
+                  "content": "</>",
+                  "width": 1296,
+                  "height": 1564,
+                  "flipX": false,
+                  "flipY": false,
+                  "x": -60,
+                  "y": 220
+                },
+                "Gwhpd": {
+                  "content": "Stack",
+                  "fontSize": 200,
+                  "letterSpacing": -6
+                },
+                "x7YX7S": {
+                  "enabled": false
+                },
+                "WFt1u": {
+                  "content": "Tools, agents, process"
+                },
+                "D2X07m": {
+                  "content": "Astro · Solid · Bun"
+                },
+                "z3GUZ": {
+                  "content": "Cloudflare Pages"
+                }
+              }
+            },
+            {
+              "id": "DD9ep",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "Home",
+              "descendants": {
+                "vldwr": {
+                  "content": "ai",
+                  "x": 107,
+                  "y": 118,
+                  "fontSize": 1260
+                },
+                "Gwhpd": {
+                  "content": "Building real projects",
+                  "fontSize": 96,
+                  "letterSpacing": -2.6
+                },
+                "x7YX7S": {
+                  "content": "with AI-assisted coding",
+                  "fontSize": 96,
+                  "letterSpacing": -2.6
+                },
+                "WFt1u": {
+                  "content": "Sergey Eroshenkov"
+                },
+                "D2X07m": {
+                  "content": "Writing code since 2006"
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "m06ob",
+          "x": 0,
+          "y": 1430,
+          "name": "Posts",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "luFOt",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "How I built my blog with coding agents",
+              "descendants": {
+                "yFCFw": {
+                  "fill": "#74787eff"
+                },
+                "vldwr": {
+                  "content": "01"
+                },
+                "Gwhpd": {
+                  "content": "How I built my blog"
+                },
+                "x7YX7S": {
+                  "content": "with coding agents"
+                },
+                "WFt1u": {
+                  "content": "April 28, 2026"
+                },
+                "D2X07m": {
+                  "content": "#ai-coding · #astro · #bun"
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "e4Zd4",
+          "x": -1500,
+          "y": 1700,
+          "name": "PosterMasterWide (component)",
+          "width": 1200,
+          "height": 630,
+          "fill": "$color-surface",
+          "reusable": true,
+          "layout": "none",
+          "clip": true,
           "children": [
             {
               "type": "text",
-              "id": "WFt1u",
-              "name": "mMeta1",
-              "fill": "$color-text",
-              "content": "Meta line one",
-              "fontFamily": "Inter",
+              "id": "t2UHh0",
+              "x": 80,
+              "y": 64,
+              "name": "wWordmark",
+              "fill": "$color-text-muted",
+              "fontFamily": "Newsreader",
               "fontSize": 56,
               "fontWeight": "500",
-              "letterSpacing": -0.6
+              "letterSpacing": -0.8,
+              "content": "techmeat.dev"
             },
             {
               "type": "text",
-              "id": "D2X07m",
-              "name": "mMeta2",
-              "fill": "$color-text-muted",
-              "content": "Meta line two",
-              "fontFamily": "IBM Plex Mono",
-              "fontSize": 48,
-              "fontWeight": "500",
-              "letterSpacing": 0.4
-            },
-            {
-              "type": "text",
-              "id": "z3GUZ",
-              "name": "mMeta3",
-              "fill": "$color-text-muted",
-              "content": "Meta line three",
-              "fontFamily": "IBM Plex Mono",
-              "fontSize": 48,
-              "fontWeight": "500",
-              "letterSpacing": 0.4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "C7s8B",
-      "x": 0,
-      "y": 0,
-      "name": "Pages",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "R3NEFV",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "Home",
-          "descendants": {
-            "vldwr": {
-              "content": "ai",
-              "x": 107,
-              "y": 118,
-              "fontSize": 1260
-            },
-            "Gwhpd": {
-              "content": "Building real projects",
-              "fontSize": 96,
-              "letterSpacing": -2.6
-            },
-            "x7YX7S": {
-              "content": "with AI-assisted coding",
-              "fontSize": 96,
-              "letterSpacing": -2.6
-            },
-            "WFt1u": {
-              "content": "Sergey Eroshenkov"
-            },
-            "D2X07m": {
-              "content": "Writing code since 2006"
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        },
-        {
-          "id": "oKsZn",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "Posts archive",
-          "descendants": {
-            "vldwr": {
-              "content": "P"
-            },
-            "Gwhpd": {
-              "content": "Archive",
-              "fontSize": 200,
-              "letterSpacing": -6
-            },
-            "x7YX7S": {
-              "enabled": false
-            },
-            "WFt1u": {
-              "content": "Every article, every locale"
-            },
-            "D2X07m": {
-              "content": "Since April 2026"
-            },
-            "z3GUZ": {
-              "content": "#ai-coding · #astro · #bun"
-            }
-          }
-        },
-        {
-          "id": "jYdwT",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "Tags index",
-          "descendants": {
-            "vldwr": {
-              "content": "#"
-            },
-            "Gwhpd": {
-              "content": "Tags",
-              "fontSize": 200,
-              "letterSpacing": -6
-            },
-            "x7YX7S": {
-              "enabled": false
-            },
-            "WFt1u": {
-              "content": "Topics across the archive"
-            },
-            "D2X07m": {
-              "content": "3 topics indexed"
-            },
-            "z3GUZ": {
-              "content": "#ai-coding · #astro · #bun"
-            }
-          }
-        },
-        {
-          "id": "oSwzJ",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "About",
-          "descendants": {
-            "vldwr": {
-              "content": "@"
-            },
-            "Gwhpd": {
-              "content": "About",
-              "fontSize": 200,
-              "letterSpacing": -6
-            },
-            "x7YX7S": {
-              "enabled": false
-            },
-            "WFt1u": {
-              "content": "Sergey Eroshenkov"
-            },
-            "D2X07m": {
-              "content": "Software engineer · Frontend"
-            },
-            "z3GUZ": {
-              "content": "@techmeat · since 2006"
-            }
-          }
-        },
-        {
-          "id": "z6aFmv",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "Stack",
-          "descendants": {
-            "vldwr": {
-              "content": "</>",
-              "width": 1296,
-              "height": 1564,
-              "flipX": false,
-              "flipY": false,
-              "x": -60,
-              "y": 220
-            },
-            "Gwhpd": {
-              "content": "Stack",
-              "fontSize": 200,
-              "letterSpacing": -6
-            },
-            "x7YX7S": {
-              "enabled": false
-            },
-            "WFt1u": {
-              "content": "Tools, agents, process"
-            },
-            "D2X07m": {
-              "content": "Astro · Solid · Bun"
-            },
-            "z3GUZ": {
-              "content": "Cloudflare Pages"
-            }
-          }
-        },
-        {
-          "id": "DD9ep",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "Home",
-          "descendants": {
-            "vldwr": {
-              "content": "ai",
-              "x": 107,
-              "y": 118,
-              "fontSize": 1260
-            },
-            "Gwhpd": {
-              "content": "Building real projects",
-              "fontSize": 96,
-              "letterSpacing": -2.6
-            },
-            "x7YX7S": {
-              "content": "with AI-assisted coding",
-              "fontSize": 96,
-              "letterSpacing": -2.6
-            },
-            "WFt1u": {
-              "content": "Sergey Eroshenkov"
-            },
-            "D2X07m": {
-              "content": "Writing code since 2006"
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "m06ob",
-      "x": 0,
-      "y": 1430,
-      "name": "Posts",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "luFOt",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "How I built my blog with coding agents",
-          "descendants": {
-            "yFCFw": {
-              "fill": "#74787eff"
-            },
-            "vldwr": {
-              "content": "01"
-            },
-            "Gwhpd": {
-              "content": "How I built my blog"
-            },
-            "x7YX7S": {
-              "content": "with coding agents"
-            },
-            "WFt1u": {
-              "content": "April 28, 2026"
-            },
-            "D2X07m": {
-              "content": "#ai-coding · #astro · #bun"
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "e4Zd4",
-      "x": -1500,
-      "y": 1700,
-      "name": "PosterMasterWide (component)",
-      "reusable": true,
-      "clip": true,
-      "width": 1200,
-      "height": 630,
-      "fill": "$color-surface",
-      "layout": "none",
-      "children": [
-        {
-          "type": "text",
-          "id": "t2UHh0",
-          "x": 80,
-          "y": 64,
-          "name": "wWordmark",
-          "fill": "$color-text-muted",
-          "content": "techmeat.dev",
-          "fontFamily": "Newsreader",
-          "fontSize": 56,
-          "fontWeight": "500",
-          "letterSpacing": -0.8
-        },
-        {
-          "type": "text",
-          "id": "CrwU5",
-          "x": 680,
-          "y": 50,
-          "name": "wBackdrop",
-          "fill": "$color-surface-sunken",
-          "content": "01",
-          "lineHeight": 0.85,
-          "fontFamily": "Newsreader",
-          "fontSize": 540,
-          "fontWeight": "500",
-          "letterSpacing": -20
-        },
-        {
-          "type": "frame",
-          "id": "JA5dh",
-          "x": 80,
-          "y": 230,
-          "name": "wide-headFrame",
-          "fill": "#FFFFFF00",
-          "layout": "vertical",
-          "children": [
-            {
-              "type": "text",
-              "id": "w98LjB",
-              "name": "wHead1",
-              "fill": "$color-text",
-              "content": "Headline line one",
-              "lineHeight": 1.05,
-              "fontFamily": "Newsreader",
-              "fontSize": 80,
-              "fontWeight": "500",
-              "letterSpacing": -2.4
-            },
-            {
-              "type": "text",
-              "id": "w1luCY",
-              "name": "wHead2",
-              "fill": "$color-text",
-              "content": "Headline line two",
-              "lineHeight": 1.05,
-              "fontFamily": "Newsreader",
-              "fontSize": 80,
-              "fontWeight": "500",
-              "letterSpacing": -2.4
-            }
-          ]
-        },
-        {
-          "type": "frame",
-          "id": "xBN5R",
-          "x": 80,
-          "y": 430,
-          "name": "wide-metaFrame",
-          "fill": "#FFFFFF00",
-          "layout": "vertical",
-          "gap": 10,
-          "children": [
-            {
-              "type": "text",
-              "id": "CY8fm",
-              "name": "wMeta1",
-              "fill": "$color-text",
-              "content": "Meta line one",
-              "fontFamily": "Inter",
-              "fontSize": 40,
-              "fontWeight": "500",
-              "letterSpacing": -0.4
-            },
-            {
-              "type": "text",
-              "id": "Igd9v",
-              "name": "wMeta2",
-              "fill": "$color-text-muted",
-              "content": "Meta line two",
-              "fontFamily": "IBM Plex Mono",
-              "fontSize": 32,
-              "fontWeight": "500",
-              "letterSpacing": 0.4
-            },
-            {
-              "type": "text",
-              "id": "FTrZW",
-              "name": "wMeta3",
-              "fill": "$color-text-muted",
-              "content": "Meta line three",
-              "fontFamily": "IBM Plex Mono",
-              "fontSize": 32,
-              "fontWeight": "500",
-              "letterSpacing": 0.4
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "h3Qcfl",
-      "x": 0,
-      "y": 2860,
-      "name": "Pages wide",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "cSiZH",
-          "type": "ref",
-          "ref": "e4Zd4",
-          "name": "Home (wide)",
-          "descendants": {
-            "CrwU5": {
-              "content": "ai",
-              "fontSize": 700,
+              "id": "CrwU5",
               "x": 680,
-              "y": 10
-            },
-            "w98LjB": {
-              "content": "Building real projects",
-              "fontSize": 64,
-              "letterSpacing": -1.6
-            },
-            "w1luCY": {
-              "content": "with AI-assisted coding",
-              "fontSize": 64,
-              "letterSpacing": -1.6
-            },
-            "CY8fm": {
-              "content": "Sergey Eroshenkov"
-            },
-            "Igd9v": {
-              "content": "Writing code since 2006"
-            },
-            "FTrZW": {
-              "enabled": false
-            }
-          }
-        },
-        {
-          "id": "s4qWX",
-          "type": "ref",
-          "ref": "e4Zd4",
-          "name": "Posts archive (wide)",
-          "descendants": {
-            "CrwU5": {
-              "content": "P"
-            },
-            "w98LjB": {
-              "content": "Archive",
-              "fontSize": 160,
-              "letterSpacing": -4.5
-            },
-            "w1luCY": {
-              "enabled": false
-            },
-            "CY8fm": {
-              "content": "Every article, every locale"
-            },
-            "Igd9v": {
-              "content": "Since April 2026"
-            },
-            "FTrZW": {
-              "content": "#ai-coding · #astro · #bun"
-            }
-          }
-        },
-        {
-          "id": "nnDLO",
-          "type": "ref",
-          "ref": "e4Zd4",
-          "name": "Tags index (wide)",
-          "descendants": {
-            "CrwU5": {
-              "content": "#"
-            },
-            "w98LjB": {
-              "content": "Tags",
-              "fontSize": 160,
-              "letterSpacing": -4.5
-            },
-            "w1luCY": {
-              "enabled": false
-            },
-            "CY8fm": {
-              "content": "Topics across the archive"
-            },
-            "Igd9v": {
-              "content": "3 topics indexed"
-            },
-            "FTrZW": {
-              "content": "#ai-coding · #astro · #bun"
-            }
-          }
-        },
-        {
-          "id": "oS0vd",
-          "type": "ref",
-          "ref": "e4Zd4",
-          "name": "About (wide)",
-          "descendants": {
-            "CrwU5": {
-              "content": "@"
-            },
-            "w98LjB": {
-              "content": "About",
-              "fontSize": 160,
-              "letterSpacing": -4.5
-            },
-            "w1luCY": {
-              "enabled": false
-            },
-            "CY8fm": {
-              "content": "Sergey Eroshenkov"
-            },
-            "Igd9v": {
-              "content": "Software engineer · Frontend"
-            },
-            "FTrZW": {
-              "content": "@techmeat · since 2006"
-            }
-          }
-        },
-        {
-          "id": "P0w93a",
-          "type": "ref",
-          "ref": "e4Zd4",
-          "name": "Stack (wide)",
-          "descendants": {
-            "CrwU5": {
-              "content": "</>",
-              "x": 580,
-              "y": 50
-            },
-            "w98LjB": {
-              "content": "Stack",
-              "fontSize": 160,
-              "letterSpacing": -4.5
-            },
-            "w1luCY": {
-              "enabled": false
-            },
-            "CY8fm": {
-              "content": "Tools, agents, process"
-            },
-            "Igd9v": {
-              "content": "Astro · Solid · Bun"
-            },
-            "FTrZW": {
-              "content": "Cloudflare Pages"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "keJ2C",
-      "x": 0,
-      "y": 3570,
-      "name": "Posts wide",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "f4aXpC",
-          "type": "ref",
-          "ref": "e4Zd4",
-          "name": "How I built my blog with coding agents (wide)",
-          "descendants": {
-            "CrwU5": {
+              "y": 50,
+              "name": "wBackdrop",
+              "fill": "$color-surface-sunken",
+              "fontFamily": "Newsreader",
+              "fontSize": 540,
+              "fontWeight": "500",
+              "letterSpacing": -20,
+              "lineHeight": 0.85,
               "content": "01"
             },
-            "w98LjB": {
-              "content": "How I built my blog"
+            {
+              "type": "frame",
+              "id": "JA5dh",
+              "x": 80,
+              "y": 230,
+              "name": "wide-headFrame",
+              "fill": "#FFFFFF00",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "w98LjB",
+                  "name": "wHead1",
+                  "fill": "$color-text",
+                  "fontFamily": "Newsreader",
+                  "fontSize": 80,
+                  "fontWeight": "500",
+                  "letterSpacing": -2.4,
+                  "lineHeight": 1.05,
+                  "content": "Headline line one"
+                },
+                {
+                  "type": "text",
+                  "id": "w1luCY",
+                  "name": "wHead2",
+                  "fill": "$color-text",
+                  "fontFamily": "Newsreader",
+                  "fontSize": 80,
+                  "fontWeight": "500",
+                  "letterSpacing": -2.4,
+                  "lineHeight": 1.05,
+                  "content": "Headline line two"
+                }
+              ]
             },
-            "w1luCY": {
-              "content": "with coding agents"
-            },
-            "CY8fm": {
-              "content": "April 28, 2026"
-            },
-            "Igd9v": {
-              "content": "#ai-coding · #astro · #bun"
-            },
-            "FTrZW": {
-              "enabled": false
+            {
+              "type": "frame",
+              "id": "xBN5R",
+              "x": 80,
+              "y": 430,
+              "name": "wide-metaFrame",
+              "fill": "#FFFFFF00",
+              "layout": "vertical",
+              "gap": 10,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CY8fm",
+                  "name": "wMeta1",
+                  "fill": "$color-text",
+                  "fontFamily": "Inter",
+                  "fontSize": 40,
+                  "fontWeight": "500",
+                  "letterSpacing": -0.4,
+                  "content": "Meta line one"
+                },
+                {
+                  "type": "text",
+                  "id": "Igd9v",
+                  "name": "wMeta2",
+                  "fill": "$color-text-muted",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 32,
+                  "fontWeight": "500",
+                  "letterSpacing": 0.4,
+                  "content": "Meta line two"
+                },
+                {
+                  "type": "text",
+                  "id": "FTrZW",
+                  "name": "wMeta3",
+                  "fill": "$color-text-muted",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 32,
+                  "fontWeight": "500",
+                  "letterSpacing": 0.4,
+                  "content": "Meta line three"
+                }
+              ]
             }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "a5ubh",
-      "x": 0,
-      "y": 3570,
-      "name": "Posts wide",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
+          ]
+        },
         {
-          "id": "NNmX1",
+          "type": "frame",
+          "id": "h3Qcfl",
+          "x": 0,
+          "y": 2860,
+          "name": "Pages wide",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "cSiZH",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "Home (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "ai",
+                  "fontSize": 700,
+                  "x": 680,
+                  "y": 10
+                },
+                "w98LjB": {
+                  "content": "Building real projects",
+                  "fontSize": 64,
+                  "letterSpacing": -1.6
+                },
+                "w1luCY": {
+                  "content": "with AI-assisted coding",
+                  "fontSize": 64,
+                  "letterSpacing": -1.6
+                },
+                "CY8fm": {
+                  "content": "Sergey Eroshenkov"
+                },
+                "Igd9v": {
+                  "content": "Writing code since 2006"
+                },
+                "FTrZW": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "s4qWX",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "Posts archive (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "P"
+                },
+                "w98LjB": {
+                  "content": "Archive",
+                  "fontSize": 160,
+                  "letterSpacing": -4.5
+                },
+                "w1luCY": {
+                  "enabled": false
+                },
+                "CY8fm": {
+                  "content": "Every article, every locale"
+                },
+                "Igd9v": {
+                  "content": "Since April 2026"
+                },
+                "FTrZW": {
+                  "content": "#ai-coding · #astro · #bun"
+                }
+              }
+            },
+            {
+              "id": "nnDLO",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "Tags index (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "#"
+                },
+                "w98LjB": {
+                  "content": "Tags",
+                  "fontSize": 160,
+                  "letterSpacing": -4.5
+                },
+                "w1luCY": {
+                  "enabled": false
+                },
+                "CY8fm": {
+                  "content": "Topics across the archive"
+                },
+                "Igd9v": {
+                  "content": "3 topics indexed"
+                },
+                "FTrZW": {
+                  "content": "#ai-coding · #astro · #bun"
+                }
+              }
+            },
+            {
+              "id": "oS0vd",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "About (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "@"
+                },
+                "w98LjB": {
+                  "content": "About",
+                  "fontSize": 160,
+                  "letterSpacing": -4.5
+                },
+                "w1luCY": {
+                  "enabled": false
+                },
+                "CY8fm": {
+                  "content": "Sergey Eroshenkov"
+                },
+                "Igd9v": {
+                  "content": "Software engineer · Frontend"
+                },
+                "FTrZW": {
+                  "content": "@techmeat · since 2006"
+                }
+              }
+            },
+            {
+              "id": "P0w93a",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "Stack (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "</>",
+                  "x": 580,
+                  "y": 50
+                },
+                "w98LjB": {
+                  "content": "Stack",
+                  "fontSize": 160,
+                  "letterSpacing": -4.5
+                },
+                "w1luCY": {
+                  "enabled": false
+                },
+                "CY8fm": {
+                  "content": "Tools, agents, process"
+                },
+                "Igd9v": {
+                  "content": "Astro · Solid · Bun"
+                },
+                "FTrZW": {
+                  "content": "Cloudflare Pages"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "keJ2C",
+          "x": 0,
+          "y": 3570,
+          "name": "Posts wide",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "f4aXpC",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "How I built my blog with coding agents (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "01"
+                },
+                "w98LjB": {
+                  "content": "How I built my blog"
+                },
+                "w1luCY": {
+                  "content": "with coding agents"
+                },
+                "CY8fm": {
+                  "content": "April 28, 2026"
+                },
+                "Igd9v": {
+                  "content": "#ai-coding · #astro · #bun"
+                },
+                "FTrZW": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "a5ubh",
+          "x": 0,
+          "y": 3570,
+          "name": "Posts wide",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "NNmX1",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "How I built my blog with coding agents (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "01"
+                },
+                "w98LjB": {
+                  "content": "How I built my blog"
+                },
+                "w1luCY": {
+                  "content": "with coding agents"
+                },
+                "CY8fm": {
+                  "content": "April 28, 2026"
+                },
+                "Igd9v": {
+                  "content": "#ai-coding · #astro · #bun"
+                },
+                "FTrZW": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "r85bZ",
+          "x": 0,
+          "y": 4280,
+          "name": "Posts wide",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "V6AdB",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "How I built my blog with coding agents (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "02"
+                },
+                "w98LjB": {
+                  "content": "How I Built "
+                },
+                "w1luCY": {
+                  "content": "OpenSecondBrain"
+                },
+                "CY8fm": {
+                  "content": "May 09, 2026"
+                },
+                "Igd9v": {
+                  "enabled": false
+                },
+                "FTrZW": {
+                  "content": "#second-brain · #dark-factory · #hermes\n#openclaw · #claude-code · #codex",
+                  "flipX": false,
+                  "flipY": false,
+                  "width": 774,
+                  "height": 108,
+                  "textGrowth": "fixed-width-height"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cZi8L",
+          "x": 0,
+          "y": 4990,
+          "name": "Posts wide",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "cAk8D",
+              "type": "ref",
+              "ref": "e4Zd4",
+              "name": "How I built my blog with coding agents (wide)",
+              "descendants": {
+                "CrwU5": {
+                  "content": "03"
+                },
+                "w98LjB": {
+                  "content": "How I gave "
+                },
+                "w1luCY": {
+                  "content": "my AI agent a wallet"
+                },
+                "CY8fm": {
+                  "content": "May 10, 2026"
+                },
+                "Igd9v": {
+                  "enabled": false
+                },
+                "FTrZW": {
+                  "content": "#second-brain · #pay-memory · #agent-payments · #pay-sh · #solana",
+                  "flipX": false,
+                  "flipY": false,
+                  "width": 699,
+                  "height": 114,
+                  "textGrowth": "fixed-width-height"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "KA4yD",
           "type": "ref",
           "ref": "e4Zd4",
           "name": "How I built my blog with coding agents (wide)",
+          "y": 5700,
+          "x": 0,
           "descendants": {
             "CrwU5": {
-              "content": "01"
+              "content": "04"
             },
             "w98LjB": {
-              "content": "How I built my blog"
+              "content": "How I Built the First"
             },
             "w1luCY": {
-              "content": "with coding agents"
+              "content": "Dark Factory Workflow"
             },
             "CY8fm": {
-              "content": "April 28, 2026"
-            },
-            "Igd9v": {
-              "content": "#ai-coding · #astro · #bun"
-            },
-            "FTrZW": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "r85bZ",
-      "x": 0,
-      "y": 4280,
-      "name": "Posts wide",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "V6AdB",
-          "type": "ref",
-          "ref": "e4Zd4",
-          "name": "How I built my blog with coding agents (wide)",
-          "descendants": {
-            "CrwU5": {
-              "content": "02"
-            },
-            "w98LjB": {
-              "content": "How I Built "
-            },
-            "w1luCY": {
-              "content": "OpenSecondBrain"
-            },
-            "CY8fm": {
-              "content": "May 09, 2026"
+              "content": "May 17, 2026"
             },
             "Igd9v": {
               "enabled": false
             },
             "FTrZW": {
-              "content": "#second-brain · #dark-factory · #hermes\n#openclaw · #claude-code · #codex",
-              "flipX": false,
-              "flipY": false,
-              "width": 774,
-              "height": 108,
-              "x": 0,
-              "y": 58,
-              "textGrowth": "fixed-width-height"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "cZi8L",
-      "x": 0,
-      "y": 4990,
-      "name": "Posts wide",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "cAk8D",
-          "type": "ref",
-          "ref": "e4Zd4",
-          "name": "How I built my blog with coding agents (wide)",
-          "descendants": {
-            "CrwU5": {
-              "content": "03"
-            },
-            "w98LjB": {
-              "content": "How I gave "
-            },
-            "w1luCY": {
-              "content": "my AI agent a wallet"
-            },
-            "CY8fm": {
-              "content": "May 10, 2026"
-            },
-            "Igd9v": {
-              "enabled": false
-            },
-            "FTrZW": {
-              "content": "#second-brain · #pay-memory · #agent-payments · #pay-sh · #solana",
+              "content": "#second-brain · #dark-factory · #hermes · #kanban · #workflow",
               "flipX": false,
               "flipY": false,
               "width": 699,
               "height": 114,
-              "x": 0,
-              "y": 58,
+              "textGrowth": "fixed-width-height"
+            }
+          }
+        },
+        {
+          "id": "xwrh4",
+          "type": "ref",
+          "ref": "e4Zd4",
+          "name": "How I built my blog with coding agents (wide)",
+          "y": 6410,
+          "x": 0,
+          "descendants": {
+            "CrwU5": {
+              "content": "05"
+            },
+            "w98LjB": {
+              "content": "Dark Factory and"
+            },
+            "w1luCY": {
+              "content": "Open Second Brain"
+            },
+            "CY8fm": {
+              "content": "May 24, 2026"
+            },
+            "Igd9v": {
+              "enabled": false
+            },
+            "FTrZW": {
+              "content": "#second-brain · #dark-factory · #hermes · #agents",
+              "flipX": false,
+              "flipY": false,
+              "width": 699,
+              "height": 114,
+              "textGrowth": "fixed-width-height"
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "aPyMC",
+          "x": 1160,
+          "y": 1430,
+          "name": "Posts",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "NI21I",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "How I built my blog with coding agents",
+              "descendants": {
+                "yFCFw": {
+                  "fill": "#74787eff"
+                },
+                "vldwr": {
+                  "content": "02"
+                },
+                "Gwhpd": {
+                  "content": "How I Built "
+                },
+                "x7YX7S": {
+                  "content": "OpenSecondBrain"
+                },
+                "WFt1u": {
+                  "content": "May 09, 2026"
+                },
+                "D2X07m": {
+                  "content": "#second-brain · #dark-factory · #hermes · #openclaw · \n#claude-code · #codex",
+                  "textGrowth": "fixed-width-height",
+                  "width": 932,
+                  "height": 224,
+                  "flipX": false,
+                  "flipY": false
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Hb3zQ",
+          "x": 2320,
+          "y": 1430,
+          "name": "Posts",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "ykWli",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "How I built my blog with coding agents",
+              "descendants": {
+                "yFCFw": {
+                  "fill": "#74787eff"
+                },
+                "vldwr": {
+                  "content": "03"
+                },
+                "Gwhpd": {
+                  "content": "How I gave "
+                },
+                "x7YX7S": {
+                  "content": "my AI agent a wallet"
+                },
+                "WFt1u": {
+                  "content": "May 10, 2026"
+                },
+                "D2X07m": {
+                  "content": "#second-brain · #pay-memory · #agent-payments · #pay-sh · #solana",
+                  "textGrowth": "fixed-width-height",
+                  "width": 932,
+                  "height": 224,
+                  "flipX": false,
+                  "flipY": false
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "E5mVUC",
+          "x": 3480,
+          "y": 1430,
+          "name": "Posts",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "SNUIx",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "How I built my blog with coding agents",
+              "descendants": {
+                "yFCFw": {
+                  "fill": "#74787eff"
+                },
+                "vldwr": {
+                  "content": "04"
+                },
+                "Gwhpd": {
+                  "content": "How I Built the First"
+                },
+                "x7YX7S": {
+                  "content": "Dark Factory\nWorkflow"
+                },
+                "WFt1u": {
+                  "content": "May 17, 2026"
+                },
+                "D2X07m": {
+                  "content": "#second-brain · #dark-factory · #hermes · #kanban · #workflow",
+                  "textGrowth": "fixed-width-height",
+                  "width": 932,
+                  "height": 224,
+                  "flipX": false,
+                  "flipY": false
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fMtef",
+          "x": 4640,
+          "y": 1430,
+          "name": "Posts",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "sV0e7",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "How I built my blog with coding agents",
+              "descendants": {
+                "yFCFw": {
+                  "fill": "#74787eff"
+                },
+                "vldwr": {
+                  "content": "05"
+                },
+                "Gwhpd": {
+                  "content": "Dark Factory and"
+                },
+                "x7YX7S": {
+                  "content": "Open Second Brain"
+                },
+                "WFt1u": {
+                  "content": "May 24, 2026"
+                },
+                "D2X07m": {
+                  "content": "#second-brain · #dark-factory · #hermes · #agents",
+                  "textGrowth": "fixed-width-height",
+                  "width": 932,
+                  "height": 224,
+                  "flipX": false,
+                  "flipY": false
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "e874QL",
+          "x": 5800,
+          "y": 1430,
+          "name": "Posts",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "L2zxvh",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "06 Dark Factory Got Its Next Layer",
+              "descendants": {
+                "yFCFw": {
+                  "fill": "#74787eff"
+                },
+                "vldwr": {
+                  "content": "06"
+                },
+                "Gwhpd": {
+                  "content": "Dark Factory"
+                },
+                "x7YX7S": {
+                  "content": "Got Its Next Layer"
+                },
+                "WFt1u": {
+                  "content": "June 16, 2026"
+                },
+                "D2X07m": {
+                  "content": "#second-brain · #dark-factory ·\n#hermes · #workflows · #agents",
+                  "textGrowth": "fixed-width-height",
+                  "width": 932,
+                  "height": 224
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IrQT2",
+          "x": 6960,
+          "y": 1430,
+          "name": "Posts",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "FiZnz",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "07 Muscle Memory for Coding Agents",
+              "descendants": {
+                "yFCFw": {
+                  "fill": "#74787eff"
+                },
+                "vldwr": {
+                  "content": "07"
+                },
+                "Gwhpd": {
+                  "content": "Muscle Memory"
+                },
+                "x7YX7S": {
+                  "content": "for Coding Agents"
+                },
+                "WFt1u": {
+                  "content": "November 29, 2026"
+                },
+                "D2X07m": {
+                  "content": "#second-brain · #playbooks ·\n#agents · #memory · #workflows",
+                  "textGrowth": "fixed-width-height",
+                  "width": 932,
+                  "height": 224
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "Wwftu",
+          "type": "ref",
+          "ref": "e4Zd4",
+          "name": "06 Dark Factory Got Its Next Layer (wide)",
+          "x": 0,
+          "y": 7120,
+          "descendants": {
+            "CrwU5": {
+              "content": "06"
+            },
+            "w98LjB": {
+              "content": "Dark Factory"
+            },
+            "w1luCY": {
+              "content": "Got Its Next Layer"
+            },
+            "CY8fm": {
+              "content": "June 16, 2026"
+            },
+            "Igd9v": {
+              "enabled": false
+            },
+            "FTrZW": {
+              "content": "#second-brain · #dark-factory ·\n#hermes · #workflows · #agents",
+              "width": 699,
+              "height": 114,
+              "textGrowth": "fixed-width-height"
+            }
+          }
+        },
+        {
+          "id": "drmXm",
+          "type": "ref",
+          "ref": "e4Zd4",
+          "name": "07 Muscle Memory for Coding Agents (wide)",
+          "x": 0,
+          "y": 7830,
+          "descendants": {
+            "CrwU5": {
+              "content": "07"
+            },
+            "w98LjB": {
+              "content": "Muscle Memory"
+            },
+            "w1luCY": {
+              "content": "for Coding Agents"
+            },
+            "CY8fm": {
+              "content": "November 29, 2026"
+            },
+            "Igd9v": {
+              "enabled": false
+            },
+            "FTrZW": {
+              "content": "#second-brain · #playbooks ·\n#agents · #memory · #workflows",
+              "width": 699,
+              "height": 114,
+              "textGrowth": "fixed-width-height"
+            }
+          }
+        },
+        {
+          "type": "frame",
+          "id": "c31Ad7",
+          "x": 8120,
+          "y": 1430,
+          "name": "Posts",
+          "fill": "#FFFFFF00",
+          "gap": 80,
+          "children": [
+            {
+              "id": "jvlnG",
+              "type": "ref",
+              "ref": "d6WmVB",
+              "name": "08 Fixing the Skill That Hurt Agents",
+              "descendants": {
+                "yFCFw": {
+                  "fill": "#74787eff"
+                },
+                "vldwr": {
+                  "content": "08"
+                },
+                "Gwhpd": {
+                  "content": "Fixing the Skill"
+                },
+                "x7YX7S": {
+                  "content": "That Hurt Agents"
+                },
+                "WFt1u": {
+                  "content": "December 24, 2026"
+                },
+                "D2X07m": {
+                  "content": "#typescript · #agent-skills ·\n#formal-verification · #evals",
+                  "textGrowth": "fixed-width-height",
+                  "width": 932,
+                  "height": 224
+                },
+                "z3GUZ": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "STJx5",
+          "type": "ref",
+          "ref": "e4Zd4",
+          "name": "08 Fixing the Skill That Hurt Agents (wide)",
+          "x": 0,
+          "y": 8540,
+          "descendants": {
+            "CrwU5": {
+              "content": "08"
+            },
+            "w98LjB": {
+              "content": "Fixing the Skill"
+            },
+            "w1luCY": {
+              "content": "That Hurt Agents"
+            },
+            "CY8fm": {
+              "content": "December 24, 2026"
+            },
+            "Igd9v": {
+              "enabled": false
+            },
+            "FTrZW": {
+              "content": "#typescript · #agent-skills ·\n#formal-verification · #evals",
+              "width": 699,
+              "height": 114,
               "textGrowth": "fixed-width-height"
             }
           }
         }
       ]
-    },
-    {
-      "id": "KA4yD",
-      "type": "ref",
-      "ref": "e4Zd4",
-      "name": "How I built my blog with coding agents (wide)",
-      "y": 5700,
-      "x": 0,
-      "descendants": {
-        "CrwU5": {
-          "content": "04"
-        },
-        "w98LjB": {
-          "content": "How I Built the First"
-        },
-        "w1luCY": {
-          "content": "Dark Factory Workflow"
-        },
-        "CY8fm": {
-          "content": "May 17, 2026"
-        },
-        "Igd9v": {
-          "enabled": false
-        },
-        "FTrZW": {
-          "content": "#second-brain · #dark-factory · #hermes · #kanban · #workflow",
-          "flipX": false,
-          "flipY": false,
-          "width": 699,
-          "height": 114,
-          "x": 0,
-          "y": 58,
-          "textGrowth": "fixed-width-height"
-        }
-      }
-    },
-    {
-      "id": "xwrh4",
-      "type": "ref",
-      "ref": "e4Zd4",
-      "name": "How I built my blog with coding agents (wide)",
-      "y": 6410,
-      "x": 0,
-      "descendants": {
-        "CrwU5": {
-          "content": "05"
-        },
-        "w98LjB": {
-          "content": "Dark Factory and"
-        },
-        "w1luCY": {
-          "content": "Open Second Brain"
-        },
-        "CY8fm": {
-          "content": "May 24, 2026"
-        },
-        "Igd9v": {
-          "enabled": false
-        },
-        "FTrZW": {
-          "content": "#second-brain · #dark-factory · #hermes · #agents",
-          "flipX": false,
-          "flipY": false,
-          "width": 699,
-          "height": 114,
-          "x": 0,
-          "y": 58,
-          "textGrowth": "fixed-width-height"
-        }
-      }
-    },
-    {
-      "type": "frame",
-      "id": "aPyMC",
-      "x": 1160,
-      "y": 1430,
-      "name": "Posts",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "NI21I",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "How I built my blog with coding agents",
-          "descendants": {
-            "yFCFw": {
-              "fill": "#74787eff"
-            },
-            "vldwr": {
-              "content": "02"
-            },
-            "Gwhpd": {
-              "content": "How I Built "
-            },
-            "x7YX7S": {
-              "content": "OpenSecondBrain"
-            },
-            "WFt1u": {
-              "content": "May 09, 2026"
-            },
-            "D2X07m": {
-              "content": "#second-brain · #dark-factory · #hermes · #openclaw · \n#claude-code · #codex",
-              "textGrowth": "fixed-width-height",
-              "width": 932,
-              "height": 224,
-              "flipX": false,
-              "flipY": false,
-              "x": 0,
-              "y": 86
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "Hb3zQ",
-      "x": 2320,
-      "y": 1430,
-      "name": "Posts",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "ykWli",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "How I built my blog with coding agents",
-          "descendants": {
-            "yFCFw": {
-              "fill": "#74787eff"
-            },
-            "vldwr": {
-              "content": "03"
-            },
-            "Gwhpd": {
-              "content": "How I gave "
-            },
-            "x7YX7S": {
-              "content": "my AI agent a wallet"
-            },
-            "WFt1u": {
-              "content": "May 10, 2026"
-            },
-            "D2X07m": {
-              "content": "#second-brain · #pay-memory · #agent-payments · #pay-sh · #solana",
-              "textGrowth": "fixed-width-height",
-              "width": 932,
-              "height": 224,
-              "flipX": false,
-              "flipY": false,
-              "x": 0,
-              "y": 86
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "E5mVUC",
-      "x": 3480,
-      "y": 1430,
-      "name": "Posts",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "SNUIx",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "How I built my blog with coding agents",
-          "descendants": {
-            "yFCFw": {
-              "fill": "#74787eff"
-            },
-            "vldwr": {
-              "content": "04"
-            },
-            "Gwhpd": {
-              "content": "How I Built the First"
-            },
-            "x7YX7S": {
-              "content": "Dark Factory\nWorkflow"
-            },
-            "WFt1u": {
-              "content": "May 17, 2026"
-            },
-            "D2X07m": {
-              "content": "#second-brain · #dark-factory · #hermes · #kanban · #workflow",
-              "textGrowth": "fixed-width-height",
-              "width": 932,
-              "height": 224,
-              "flipX": false,
-              "flipY": false,
-              "x": 0,
-              "y": 86
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "fMtef",
-      "x": 4640,
-      "y": 1430,
-      "name": "Posts",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "sV0e7",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "How I built my blog with coding agents",
-          "descendants": {
-            "yFCFw": {
-              "fill": "#74787eff"
-            },
-            "vldwr": {
-              "content": "05"
-            },
-            "Gwhpd": {
-              "content": "Dark Factory and"
-            },
-            "x7YX7S": {
-              "content": "Open Second Brain"
-            },
-            "WFt1u": {
-              "content": "May 24, 2026"
-            },
-            "D2X07m": {
-              "content": "#second-brain · #dark-factory · #hermes · #agents",
-              "textGrowth": "fixed-width-height",
-              "width": 932,
-              "height": 224,
-              "flipX": false,
-              "flipY": false,
-              "x": 0,
-              "y": 86
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "e874QL",
-      "x": 5800,
-      "y": 1430,
-      "name": "Posts",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "L2zxvh",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "06 Dark Factory Got Its Next Layer",
-          "descendants": {
-            "yFCFw": {
-              "fill": "#74787eff"
-            },
-            "vldwr": {
-              "content": "06"
-            },
-            "Gwhpd": {
-              "content": "Dark Factory"
-            },
-            "x7YX7S": {
-              "content": "Got Its Next Layer"
-            },
-            "WFt1u": {
-              "content": "June 16, 2026"
-            },
-            "D2X07m": {
-              "content": "#second-brain · #dark-factory ·\n#hermes · #workflows · #agents",
-              "textGrowth": "fixed-width-height",
-              "width": 932,
-              "height": 224,
-              "x": 0,
-              "y": 86
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "frame",
-      "id": "IrQT2",
-      "x": 6960,
-      "y": 1430,
-      "name": "Posts",
-      "fill": "#FFFFFF00",
-      "gap": 80,
-      "children": [
-        {
-          "id": "FiZnz",
-          "type": "ref",
-          "ref": "d6WmVB",
-          "name": "07 Muscle Memory for Coding Agents",
-          "descendants": {
-            "yFCFw": {
-              "fill": "#74787eff"
-            },
-            "vldwr": {
-              "content": "07"
-            },
-            "Gwhpd": {
-              "content": "Muscle Memory"
-            },
-            "x7YX7S": {
-              "content": "for Coding Agents"
-            },
-            "WFt1u": {
-              "content": "November 29, 2026"
-            },
-            "D2X07m": {
-              "content": "#second-brain · #playbooks ·\n#agents · #memory · #workflows",
-              "textGrowth": "fixed-width-height",
-              "width": 932,
-              "height": 224,
-              "x": 0,
-              "y": 86
-            },
-            "z3GUZ": {
-              "enabled": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "Wwftu",
-      "type": "ref",
-      "ref": "e4Zd4",
-      "name": "06 Dark Factory Got Its Next Layer (wide)",
-      "x": 0,
-      "y": 7120,
-      "descendants": {
-        "CrwU5": {
-          "content": "06"
-        },
-        "w98LjB": {
-          "content": "Dark Factory"
-        },
-        "w1luCY": {
-          "content": "Got Its Next Layer"
-        },
-        "CY8fm": {
-          "content": "June 16, 2026"
-        },
-        "Igd9v": {
-          "enabled": false
-        },
-        "FTrZW": {
-          "content": "#second-brain · #dark-factory ·\n#hermes · #workflows · #agents",
-          "width": 699,
-          "height": 114,
-          "x": 0,
-          "y": 58,
-          "textGrowth": "fixed-width-height"
-        }
-      }
-    },
-    {
-      "id": "drmXm",
-      "type": "ref",
-      "ref": "e4Zd4",
-      "name": "07 Muscle Memory for Coding Agents (wide)",
-      "x": 0,
-      "y": 7830,
-      "descendants": {
-        "CrwU5": {
-          "content": "07"
-        },
-        "w98LjB": {
-          "content": "Muscle Memory"
-        },
-        "w1luCY": {
-          "content": "for Coding Agents"
-        },
-        "CY8fm": {
-          "content": "November 29, 2026"
-        },
-        "Igd9v": {
-          "enabled": false
-        },
-        "FTrZW": {
-          "content": "#second-brain · #playbooks ·\n#agents · #memory · #workflows",
-          "width": 699,
-          "height": 114,
-          "x": 0,
-          "y": 58,
-          "textGrowth": "fixed-width-height"
-        }
-      }
     }
   ],
   "variables": {
@@ -1302,5 +1359,6 @@
       "type": "color",
       "value": "#B14A3C"
     }
-  }
+  },
+  "fileToken": "30227afc-1a76-470f-9692-823908d469e7"
 }

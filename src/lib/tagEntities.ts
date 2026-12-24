@@ -34,6 +34,17 @@ export const tagEntities: Record<string, TagEntity> = {
       "https://www.wikidata.org/wiki/Q113048518",
     ],
   },
+  typescript: {
+    name: "TypeScript",
+    sameAs: ["https://en.wikipedia.org/wiki/TypeScript", "https://www.wikidata.org/wiki/Q978185"],
+  },
+  "formal-verification": {
+    name: "Formal verification",
+    sameAs: [
+      "https://en.wikipedia.org/wiki/Formal_verification",
+      "https://www.wikidata.org/wiki/Q173326",
+    ],
+  },
 };
 
 export function tagAbout(tag: string): TagEntity | null {
