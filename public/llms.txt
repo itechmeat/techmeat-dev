@@ -8,6 +8,7 @@ The site is multilingual (English canonical, plus Spanish, French, German, Portu
 
 - [All posts (English)](https://techmeat.dev/posts/): the full archive of long-form articles.
 - [How I built this blog with coding agents](https://techmeat.dev/posts/building-techmeat-dev-with-coding-agents/): the story of launching techmeat.dev — from a spontaneous idea and a set of skills to Astro, Cloudflare Pages, brainstorming, and the first version of the blog.
+- [My TypeScript Skill Got in the Way of AI Agents. How I Raised Their Score from 63% to 77%](https://techmeat.dev/posts/typescript-fullstack-developer-skill/): how the open TypeScript FullStack Developer skill for Claude Code, Codex and other agents is built, what the measurements with and without it showed, and how to check whether your own skill helps an agent.
 
 ## About the author
 

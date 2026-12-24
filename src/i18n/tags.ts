@@ -43,6 +43,7 @@ const labels: Record<string, Partial<Record<Locale, string>>> = {
     zh: "Bun",
     bn: "Bun",
   },
+  typescript: { en: "TypeScript" },
   // Add more tags as posts introduce them.
 };
 
